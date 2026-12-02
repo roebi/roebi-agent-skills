@@ -12,7 +12,7 @@ No manual editing. Algorithm first, no Skill needed.
 
 **User filter:** `roebi`
 **Topic:** [`roebi-agent-skills`](https://github.com/topics/roebi-agent-skills)
-**Last updated:** 2026-11-30 18:07 UTC
+**Last updated:** 2026-12-02 00:57 UTC
 
 ---
 
